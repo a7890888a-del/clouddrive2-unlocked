@@ -1,0 +1,25 @@
+# 构建产物
+build/
+dist/
+*.tgz
+*.tar.gz
+*.patched
+
+# 分析中间产物
+analysis/
+rootfs/
+layers/
+official/
+*.strings.txt
+
+# 敏感
+config/
+*.sqlite
+*.db
+.env
+
+# 系统
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

@@ -1,0 +1,108 @@
+{
+  "name": "clouddrive2 v1.2.0 linux-x86_64 unlock patch",
+  "target": "clouddrive (official 1.2.0, linux x86_64)",
+  "base_sha256": "1af1f854516c7a3cf0168e9b78f1479efd079280a27fd4385c17eaf4517a28db",
+  "patched_sha256": "ad4b40623e09272f4667ff24252493040e4620c35e7adf153ccc10c562eaf363",
+  "file_size": 46161840,
+  "patch_count": 14,
+  "patches": [
+    {
+      "offset": "0xc4de86",
+      "length": 8,
+      "original": "55415653bd010000",
+      "patched": "31c0baffffff7fc3",
+      "note": "quota query #1 -> (0, u32::MAX)"
+    },
+    {
+      "offset": "0xc4df0f",
+      "length": 3,
+      "original": "555350",
+      "patched": "31c0c3",
+      "note": "licence/expiry check -> false"
+    },
+    {
+      "offset": "0xc4e1d5",
+      "length": 8,
+      "original": "55415653e831fdff",
+      "patched": "31c0baffffff7fc3",
+      "note": "quota query #2 -> (0, u32::MAX)"
+    },
+    {
+      "offset": "0xc4e49f",
+      "length": 6,
+      "original": "555350e868fa",
+      "patched": "b801000000c3",
+      "note": "capability flag #1 -> true"
+    },
+    {
+      "offset": "0xc4ef17",
+      "length": 6,
+      "original": "555350e8f0ef",
+      "patched": "b801000000c3",
+      "note": "capability flag #2 -> true"
+    },
+    {
+      "offset": "0xc4f02d",
+      "length": 8,
+      "original": "55415653bd010000",
+      "patched": "31c0baffffff7fc3",
+      "note": "quota query #3 -> (0, u32::MAX)"
+    },
+    {
+      "offset": "0xc4f118",
+      "length": 6,
+      "original": "555350e82201",
+      "patched": "b801000000c3",
+      "note": "capability flag #3 -> true"
+    },
+    {
+      "offset": "0xc4f457",
+      "length": 6,
+      "original": "555350e8b0ea",
+      "patched": "b801000000c3",
+      "note": "capability flag #4 -> true"
+    },
+    {
+      "offset": "0xc4f4d4",
+      "length": 6,
+      "original": "555350e833ea",
+      "patched": "b801000000c3",
+      "note": "capability flag #5 -> true"
+    },
+    {
+      "offset": "0xc4f551",
+      "length": 6,
+      "original": "555350e8b6e9",
+      "patched": "b801000000c3",
+      "note": "capability flag #6 -> true"
+    },
+    {
+      "offset": "0xc4f8c0",
+      "length": 6,
+      "original": "555350e847e6",
+      "patched": "b801000000c3",
+      "note": "capability flag #7 -> true"
+    },
+    {
+      "offset": "0xc4f93d",
+      "length": 6,
+      "original": "555350e8cae5",
+      "patched": "b801000000c3",
+      "note": "capability flag #8 -> true"
+    },
+    {
+      "offset": "0xc4fc85",
+      "length": 6,
+      "original": "555350e882e2",
+      "patched": "b801000000c3",
+      "note": "capability flag #9 -> true"
+    },
+    {
+      "offset": "0x247d016",
+      "length": 1,
+      "original": "61",
+      "patched": "78",
+      "note": "rodata: 'api/Versions/' -> 'xpi/Versions/' (disable update check)"
+    }
+  ]
+}

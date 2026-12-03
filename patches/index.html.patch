@@ -1,0 +1,9 @@
+﻿--- a/wwwroot/index.html	(official 1.2.0, 13453 bytes)
++++ b/wwwroot/index.html	(unlocked image, 13494 bytes)
+@@ -287,4 +287,6 @@
+         }
+     </script>
++
++<script src="/cd_ui_patch.js"></script>
+ </body>
+ </html>

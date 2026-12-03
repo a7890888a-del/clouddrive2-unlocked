@@ -1,0 +1,18 @@
+services:
+  clouddrive2:
+    image: imjix/clouddrive2-unlocked:latest
+    container_name: clouddrive2
+    privileged: true
+    restart: unless-stopped
+    environment:
+      - CLOUDDRIVE_HOME=/Config
+      - CLOUDDRIVE_MEDIA_SERVER=1
+      - PUID=0
+      - PGID=0
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./config:/Config
+    ports:
+      - "19798:19798"
+      # HTTPS（可选）：
+      # - "19799:19799"
